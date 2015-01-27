@@ -1,7 +1,6 @@
 To build the CF Conventions document from the Docbook sources:
 
 1. Download and install xsltproc.
-
 2. Download and install fop.
 3. git clone git@github.com:cf-convention/cf-convention.github.io.git
   (or do a pull if you already have a local copy of the repository)
